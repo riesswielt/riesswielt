@@ -30,12 +30,24 @@ A Towny server I founded and ran. Over its lifetime it reached **2,000+ players*
 - Ran the community side: Discord server, bots, events and moderation
 - The second season was shut down due to insufficient funding
 
+### Garry's Mod Roleplay Server · *Garry's Mod, Lua (GLua), Helix*
+My own roleplay server, built on the Helix framework.
+
+- Wrote many of the server's gameplay scripts in GLua and built custom maps in the Hammer editor
+- Ran joint projects with the Garry's Mod Türkiye community
+- Several Kick and Twitch streamers broadcast live from the server
+
+## Community & leadership
+
+- **Garry's Mod Türkiye:** Administrator & Developer
+- **Radum Roleplay:** Management team member
+
 ## Tech
 
-- **Languages:** C#, Luau, Java, Python
-- **Engines & platforms:** Unity, Roblox Studio, Paper/Spigot (Minecraft)
+- **Languages:** C#, Luau, Lua (GLua), Java, Python
+- **Engines & platforms:** Unity, Roblox Studio, Garry's Mod (Helix), Paper/Spigot (Minecraft)
 - **Backend & multiplayer:** DataStore, MemoryStore, MessagingService, TeleportService, Towny
-- **Tools:** Git, Visual Studio, VS Code, Rojo, Selene, StyLua, Discord bots
+- **Tools:** Git, Visual Studio, VS Code, Hammer Editor, Rojo, Selene, StyLua, Discord bots
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,discord&theme=dark" alt="Git, GitHub, Visual Studio, VS Code, Discord" />
