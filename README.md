@@ -32,12 +32,10 @@ A Towny server I founded and ran. Over its lifetime it reached **2,000+ players*
 
 ## Tech
 
-| | |
-|---|---|
-| **Languages** | C#, Luau, Java, Python |
-| **Engines & platforms** | Unity, Roblox Studio, Paper/Spigot (Minecraft) |
-| **Backend & multiplayer** | DataStore, MemoryStore, MessagingService, TeleportService, Towny |
-| **Tools** | Git, Visual Studio, VS Code, Rojo, Selene, StyLua, Discord bots |
+- **Languages:** C#, Luau, Java, Python
+- **Engines & platforms:** Unity, Roblox Studio, Paper/Spigot (Minecraft)
+- **Backend & multiplayer:** DataStore, MemoryStore, MessagingService, TeleportService, Towny
+- **Tools:** Git, Visual Studio, VS Code, Rojo, Selene, StyLua, Discord bots
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,discord&theme=dark" alt="Git, GitHub, Visual Studio, VS Code, Discord" />
