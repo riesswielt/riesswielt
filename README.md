@@ -1,24 +1,44 @@
-# Hi, I'm Çağan 👋
+<h1 align="center">Çağan Çetinkaya</h1>
+<p align="center"><b>Game Developer · AI Engineering Student</b><br/>Ankara, Türkiye</p>
 
-AI Engineering student at **OSTİM Technical University** (Ankara) and a game developer focused on **Roblox / Luau**. I like building multiplayer systems: matchmaking, server-authoritative gameplay and the tools around them.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,unity,lua,robloxstudio,java,py&theme=dark" alt="C#, Unity, Lua, Roblox Studio, Java, Python" />
+</p>
 
-- 🎮 Currently building **[Kitchen Rush](https://github.com/riesswielt/kitchen-rush-roblox)**, a 1–4 player co-op cooking game with themed kitchens and random events
-- 👥 Led an 8-person team on Kitchen Rush and founded the **Vadi Network** game server project
-- 🎯 Looking for a game development internship in Ankara
-- 🚀 Long-term goal: start my own software company
+---
+
+I build multiplayer games and the systems that keep them running: server-authoritative gameplay, matchmaking, player data and live communities. I study AI Engineering at OSTİM Technical University and I'm looking for a game development internship in Ankara.
+
+**Now:** working on an unannounced C# / Unity project.
+
+## Featured projects
+
+### Kitchen Rush: Co-op Cooking · *Roblox, Luau*
+A 1–4 player co-op cooking game. I led an 8-person team on the project.
+
+- Server-authoritative kitchen loop; ~21k lines of strict-mode Luau, synced with Rojo
+- 4 themed kitchens and 16 modular kitchen events (shark attacks, power outages, meteor showers)
+- Cross-server party rooms with invites and join codes, reserved match servers, DataStore-backed progression
+- Procedural animation on R15 joints and full mobile support
+
+[Repository →](https://github.com/riesswielt/kitchen-rush-roblox)
+
+### Vadi Network · *Minecraft, Java* · Oct 2025 – Feb 2026
+A Towny server I founded and ran. Over its lifetime it reached **2,000+ players**.
+
+- Built on Paper/Spigot with Towny; wrote custom Java plugins for server-specific features
+- Ran the community side: Discord server, bots, events and moderation
+- The second season was shut down due to insufficient funding
 
 ## Tech
 
-- **Languages:** Luau, C#
-- **Roblox:** Rojo, Roblox Studio, DataStore / MemoryStore / MessagingService, TeleportService
-- **Tools:** VS Code, Git, Selene, StyLua, Aftman
+| | |
+|---|---|
+| **Languages** | C#, Luau, Java, Python |
+| **Engines & platforms** | Unity, Roblox Studio, Paper/Spigot (Minecraft) |
+| **Backend & multiplayer** | DataStore, MemoryStore, MessagingService, TeleportService, Towny |
+| **Tools** | Git, Visual Studio, VS Code, Rojo, Selene, StyLua, Discord bots |
 
-## Featured project
-
-### 🍳 Kitchen Rush: Co-op Cooking
-Server-authoritative co-op cooking game on Roblox (~21k lines of strict Luau).
-- 4 themed kitchens and 16 modular kitchen events (shark attacks, power outages, meteor showers...)
-- Cross-server party rooms with invites and join codes, reserved match servers
-- Procedural animation system on R15 joints, full mobile support
-
-→ [Repository](https://github.com/riesswielt/kitchen-rush-roblox)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,discord&theme=dark" alt="Git, GitHub, Visual Studio, VS Code, Discord" />
+</p>
